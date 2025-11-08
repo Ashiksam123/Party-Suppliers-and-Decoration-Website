@@ -1,0 +1,70 @@
+.bac{
+    background-color: rgb(238, 236, 236);
+}
+
+.sha{
+    background-color: lightgray;
+}
+.bground-1{
+    background-image:url('Image/image\ 17\ \(1\).png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+}
+
+.bground-2{
+    background-image:url('Image/image\ 14.png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+    opacity:90%;
+}
+
+.bground-3{
+    background-image:url('Image/image\ 12.png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+    opacity:90%;
+}
+.bground-4{
+    background-image:url('Image/image\ 11.png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+    opacity:90%;
+}
+.bground-5{
+    background-image:url('Image/image\ 5.png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+    opacity:90%;
+}
+.bground-6{
+    background-image:url('Image/Rectangle\ 17.png'); 
+    background-size:cover; 
+    background-position:center; 
+    height:300px;
+    opacity:90%;
+}
+.kj{
+    background-color: rgb(190, 190, 190);
+}
+.bm-1{
+    background: url('Image/bg-1.jpg') center/cover no-repeat; 
+    min-height: 80vh;
+}
+.bm-2{
+    background: url('Image/bg-2.jpg') center/cover no-repeat; 
+    min-height: 80vh;
+}
+.f-1{
+    font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.cl{
+    background-color: rgb(53, 201, 53);
+}
